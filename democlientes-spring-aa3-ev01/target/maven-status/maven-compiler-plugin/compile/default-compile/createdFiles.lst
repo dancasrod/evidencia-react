@@ -1,0 +1,7 @@
+clientes_spring_aa3_ev01\controller\AuthController.class
+clientes_spring_aa3_ev01\DemoclientesSpringAa3Ev01Application.class
+clientes_spring_aa3_ev01\model\Cliente.class
+clientes_spring_aa3_ev01\repository\ClienteRepository.class
+clientes_spring_aa3_ev01\service\ClienteService.class
+clientes_spring_aa3_ev01\controller\ClienteController.class
+clientes_spring_aa3_ev01\service\ClienteServiceImpl.class
